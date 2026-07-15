@@ -1,0 +1,4 @@
+﻿venv/
+.vscode/
+jobs_data_REAL_full.csv
+__pycache__/

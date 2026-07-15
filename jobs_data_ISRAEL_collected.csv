@@ -1,0 +1,36 @@
+work_year,job_title,experience_level,seniority,is_ai_role,remote,hybrid,company_size,company_size_ord,region,company_location,employee_residence,salary_in_usd,source,role_id,company,city,sal_ils_month_min_k,sal_ils_month_max_k
+2026,"Senior Deep Learning Researcher, LLM Inference",SE,3,1,0,0,L,3,IL,IL,IL,210811.0,collected_IL,1,NVIDIA,Tel Aviv,55,75
+2026,Applied AI Researcher - Visual GenAI,MI,2,1,0,0,S,1,IL,IL,IL,162162.0,collected_IL,2,Ramat Gan Startup,Ramat Gan,45,55
+2026,GenAI Engineer,MI,2,1,0,0,M,2,IL,IL,IL,136216.0,collected_IL,3,ML Israel Partner,Herzliya,38,46
+2026,"Senior AI Engineer, GenAI",SE,3,1,0,1,M,2,IL,IL,IL,149189.0,collected_IL,4,Honeycomb Insurance,Tel Aviv,42,50
+2026,Senior AI Research Engineer,SE,3,1,0,0,M,2,IL,IL,IL,167027.0,collected_IL,5,ML Israel Partner,Tel Aviv,45,58
+2026,Research Intern - Human Pose & VLM,EN,1,1,0,0,M,2,IL,IL,IL,68108.0,collected_IL,6,Academic/Corp R&D,Herzliya,18,24
+2026,LLM Engineer,MI,2,1,0,0,L,3,IL,IL,IL,129730.0,collected_IL,7,Workday,Tel Aviv,35,45
+2026,Senior ML Applied Research Scientist,SE,3,1,0,0,L,3,IL,IL,IL,171892.0,collected_IL,8,Gong,Ramat Gan,48,58
+2026,Senior Backend Engineer - LLM Infrastructure,SE,3,1,1,0,S,1,IL,IL,IL,139459.0,collected_IL,9,Stealth Startup,Remote,38,48
+2026,AI Solutions Engineer,MI,2,1,0,0,S,1,IL,IL,IL,120000.0,collected_IL,10,AI-Jobs Network,Tel Aviv,32,42
+2026,Backend Tech Lead - AI Platform,SE,3,1,0,1,M,2,IL,IL,IL,163784.0,collected_IL,11,Tufin,Tel Aviv,46,55
+2026,AI Transformation Lead,SE,3,1,0,0,S,1,IL,IL,IL,162162.0,collected_IL,12,AI-Jobs Network,Tel Aviv,45,55
+2026,Senior AI Infrastructure Engineer,SE,3,1,0,0,L,3,IL,IL,IL,155676.0,collected_IL,13,Gong,Ramat Gan,44,52
+2026,Founding Engineer - Orchestration & ML,SE,3,1,0,0,S,1,IL,IL,IL,129730.0,collected_IL,14,Neura Augma,Tel Aviv,35,45
+2026,AI Data Engineer,MI,2,1,0,0,S,1,IL,IL,IL,131351.0,collected_IL,15,AI-Jobs Network,Tel Aviv,36,45
+2026,Senior Backend Engineer - AI Framework,SE,3,1,0,0,L,3,IL,IL,IL,136216.0,collected_IL,16,Gong,Ramat Gan,38,46
+2026,Head of AI Security,EX,4,1,0,0,L,3,IL,IL,IL,194595.0,collected_IL,17,Gong,Ramat Gan,55,65
+2026,Deep Learning Expert,SE,3,1,0,0,L,3,IL,IL,IL,152432.0,collected_IL,18,Applied Materials,Rehovot,42,52
+2026,ML Engineer,MI,2,1,0,0,S,1,IL,IL,IL,120000.0,collected_IL,19,AI-Jobs Network,Tel Aviv,32,42
+2026,AI/ML Engineer,MI,2,1,0,0,L,3,IL,IL,IL,126486.0,collected_IL,20,Fintech Enterprise,Tel Aviv,34,44
+2026,Senior Machine Learning Engineer,SE,3,1,0,0,M,2,IL,IL,IL,142703.0,collected_IL,21,BlueVine,Tel Aviv,40,48
+2026,Senior CV Algorithm Developer,SE,3,1,0,0,M,2,IL,IL,IL,136216.0,collected_IL,22,Nanit,Ramat Gan,38,46
+2026,Deep Learning System Validation Engineer,MI,2,1,0,0,L,3,IL,IL,IL,113514.0,collected_IL,23,Intel,Haifa,30,40
+2026,Senior Software and Algorithm Engineer,SE,3,0,0,0,M,2,IL,IL,IL,134595.0,collected_IL,24,Bioinformatics,Tel Aviv,38,45
+2026,Lead Data Scientist,SE,3,1,0,0,L,3,IL,IL,IL,171892.0,collected_IL,25,Mastercard,Ramat Gan,48,58
+2026,Data Scientist Team Leader,SE,3,1,0,0,M,2,IL,IL,IL,152432.0,collected_IL,26,ML Israel Partner,Petah Tikva,42,52
+2026,Team Lead Data Scientist,SE,3,1,0,0,L,3,IL,IL,IL,162162.0,collected_IL,27,Pagaya,Tel Aviv,45,55
+2026,Principal Data Scientist,SE,3,1,0,0,L,3,IL,IL,IL,186486.0,collected_IL,28,Pagaya,Tel Aviv,50,65
+2026,Senior Data Analyst,SE,3,0,0,0,S,1,IL,IL,IL,97297.0,collected_IL,29,AI-Jobs Network,Tel Aviv,26,34
+2026,Data Engineering Team Lead,SE,3,0,0,0,L,3,IL,IL,IL,152432.0,collected_IL,30,SaaS Enterprise,Tel Aviv,42,52
+2026,CRM & AI Solutions Specialist,MI,2,1,0,0,M,2,IL,IL,IL,81081.0,collected_IL,31,B2B Tech Co.,Bnei Brak,22,28
+2026,Senior AI Product Manager - Sales,SE,3,1,0,0,L,3,IL,IL,IL,139459.0,collected_IL,32,Similarweb,Tel Aviv,38,48
+2026,Product Manager - Agentic AI,MI,2,1,0,0,M,2,IL,IL,IL,128108.0,collected_IL,33,Torq,Tel Aviv,35,44
+2026,AI Implementation Specialist,MI,2,1,0,0,L,3,IL,IL,IL,97297.0,collected_IL,34,Pagaya,Tel Aviv,26,34
+2026,Senior Full Stack Engineer (AI Product),SE,3,1,0,0,L,3,IL,IL,IL,129730.0,collected_IL,35,Similarweb,Tel Aviv,36,44
